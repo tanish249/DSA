@@ -153,6 +153,7 @@
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3875-construct-uniform-parity-array-i) |

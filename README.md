@@ -149,6 +149,7 @@
 | [3516-find-closest-person](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3516-find-closest-person) |
 | [3536-maximum-product-of-two-digits](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3783-mirror-distance-of-an-integer](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3870-count-commas-in-range) |
@@ -168,6 +169,7 @@
 | [2169-count-operations-to-obtain-zero](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2169-count-operations-to-obtain-zero) |
 | [2549-count-distinct-numbers-on-board](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2549-count-distinct-numbers-on-board) |
 | [2553-separate-the-digits-in-an-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2553-separate-the-digits-in-an-array) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3894-traffic-signal-color](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3894-traffic-signal-color) |
 | [3959-check-good-integer](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3959-check-good-integer) |
 ## Number Theory

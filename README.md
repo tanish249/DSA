@@ -78,6 +78,7 @@
 | [0231-power-of-two](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/0231-power-of-two) |
 | [0476-number-complement](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/0476-number-complement) |
 | [0693-binary-number-with-alternating-bits](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/0693-binary-number-with-alternating-bits) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2595-number-of-even-and-odd-bits](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2595-number-of-even-and-odd-bits) |
 ## Sorting
 |  |
@@ -125,6 +126,7 @@
 | [0509-fibonacci-number](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1025-divisor-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1688-count-of-matches-in-tournament](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1979-find-greatest-common-divisor-of-array) |

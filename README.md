@@ -118,6 +118,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1796-second-largest-digit-in-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2942-find-words-containing-character](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2942-find-words-containing-character) |
 | [3894-traffic-signal-color](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3894-traffic-signal-color) |
 ## Math

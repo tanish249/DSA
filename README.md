@@ -36,6 +36,7 @@
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2549-count-distinct-numbers-on-board) |
 | [2553-separate-the-digits-in-an-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2553-separate-the-digits-in-an-array) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2733-neither-minimum-nor-maximum](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2733-neither-minimum-nor-maximum) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2942-find-words-containing-character) |
@@ -67,6 +68,7 @@
 | [1832-check-if-the-sentence-is-pangram](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2549-count-distinct-numbers-on-board](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2549-count-distinct-numbers-on-board) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3668-restore-finishing-order](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/3668-restore-finishing-order) |
 ## Two Pointers
@@ -290,6 +292,7 @@
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1952-three-divisors) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2951-find-the-peaks](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2951-find-the-peaks) |
 ## Prime Factorization
 |  |

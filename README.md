@@ -31,6 +31,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2549-count-distinct-numbers-on-board) |
@@ -142,6 +143,7 @@
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2235-add-two-integers) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2469-convert-the-temperature](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |

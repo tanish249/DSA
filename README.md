@@ -137,6 +137,7 @@
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1688-count-of-matches-in-tournament](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1952-three-divisors](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2169-count-operations-to-obtain-zero) |
@@ -184,6 +185,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
@@ -285,5 +287,14 @@
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1952-three-divisors) |
 | [2951-find-the-peaks](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2951-find-the-peaks) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->

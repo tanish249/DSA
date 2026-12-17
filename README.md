@@ -88,6 +88,7 @@
 | [0476-number-complement](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/0476-number-complement) |
 | [0693-binary-number-with-alternating-bits](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/0693-binary-number-with-alternating-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2595-number-of-even-and-odd-bits](https://github.com/tanish249/Data-Structures-Algorithmns/tree/master/2595-number-of-even-and-odd-bits) |
 ## Sorting
 |  |
